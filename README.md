@@ -132,3 +132,12 @@ public/favicon.svg             Favicon
 - A real `npm run build` must be executed after downloading/installing dependencies. The environment that created this starter could not reach npm registry.
 - It uses publicly known academic facts and explicitly provisional descriptions for projects. Verify paper title, coauthors, descriptions, affiliations, dates, and approval to publicize before launch.
 - `public/cv.pdf` and a real photo are **not included**; no invented links or assets are shipped.
+
+## 10. Google Scholar profile
+
+Create or claim a Google Scholar Citations profile with your own Google account at https://scholar.google.com/citations?view_op=new_profile.
+Set your institutional affiliation and verified university email; add the website URL as your homepage.
+Search for the exact I4R discussion paper title before adding a manual record, to avoid duplicate citations. Use the actual authorship and official publisher record, not an invented DOI.
+
+After the profile is public, paste its verified public URL (containing the actual `user=` identifier) into `SITE.scholar` in `src/lib/site.ts`. This activates links on the homepage and footer and includes the profile in the site's Person structured data.
+The external publisher/repository hosts the full I4R paper; this website links to that original copy rather than redistributing it. Google Search Console indexing and Google Scholar article/profile indexing are separate processes.

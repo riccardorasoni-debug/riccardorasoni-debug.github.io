@@ -4,6 +4,8 @@ import PaperCard from '../../components/PaperCard.astro';
 import PeopleList from '../../components/PeopleList.astro';
 import { getCollection } from 'astro:content';
 const papers = (await getCollection('papers')).sort((a,b)=>a.data.order-b.data.order);
+const workingPapers = papers.filter((paper) => paper.data.section === 'working-papers');
+const collaborations = papers.filter((paper) => paper.data.section === 'collaborations');
 const developing = [
   {
     stage: 'Preregistered project',
@@ -26,8 +28,16 @@ const developing = [
   </section>
   <section class="site-shell research-page-list">
     <h2 class="research-list-title">Working papers</h2>
-    <div class="paper-list">{papers.map((paper)=><PaperCard paper={paper} />)}</div>
+    <div class="paper-list">{workingPapers.map((paper)=><PaperCard paper={paper} />)}</div>
   </section>
+  {collaborations.length > 0 && (
+    <section class="site-shell research-page-list" id="collaborations">
+      <h2 class="research-list-title">Research collaborations</h2>
+      <div class="paper-list">
+        {collaborations.map((paper) => <PaperCard paper={paper} />)}
+      </div>
+    </section>
+  )}
   <section class="site-shell developing-research">
     <div class="section-heading">
       <h2>Research in development</h2>
@@ -45,6 +55,6 @@ const developing = [
   </section>
   <section class="site-shell small-callout">
     <span class="kicker">A note</span>
-    <p>These brief project descriptions refer to ongoing, non-public work. Please do not reproduce or circulate the ideas or materials without permission. Public drafts and replication files will be linked here or on SSRN when they are ready.</p>
+    <p>The unpublished project descriptions above refer to ongoing, non-public work. Please do not reproduce or circulate the ideas or materials without permission. Public drafts and replication files will be linked here or on SSRN when they are ready.</p>
   </section>
 </BaseLayout>
