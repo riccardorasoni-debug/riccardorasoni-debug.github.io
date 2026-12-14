@@ -4,7 +4,7 @@ import PeopleList from './PeopleList.astro';
 interface Props { paper: CollectionEntry<'papers'>; }
 const { paper } = Astro.props;
 ---
-<details class="paper-card">
+<details class:list={["paper-card", !paper.data.image && "paper-card-text"]}>
   <summary class="paper-card-summary">
     {paper.data.image && (
       <figure class="paper-card-image">
@@ -14,17 +14,27 @@ const { paper } = Astro.props;
     <div class="paper-card-main">
       <div class="paper-card-top"><span>{paper.data.year}</span><span>{paper.data.availability}</span></div>
       <h3>{paper.data.title}</h3>
+      {paper.data.authorLine && <p class="paper-coauthors">{paper.data.authorLine}</p>}
+      {paper.data.venue && <p class="paper-venue">{paper.data.venue}</p>}
       {paper.data.coauthors.length > 0 && <p class="paper-coauthors"><PeopleList names={paper.data.coauthors} prefix="With " /></p>}
       <p>{paper.data.description}</p>
+      {paper.data.contribution && <p class="paper-contribution">{paper.data.contribution}</p>}
       <div class="paper-meta"><span>{paper.data.category}</span></div>
-      <span class="paper-expand">Read abstract <span aria-hidden="true"></span></span>
+      <span class="paper-expand">{paper.data.section === "collaborations" ? "Read summary and links" : "Read abstract"} <span aria-hidden="true"></span></span>
     </div>
   </summary>
   <div class="paper-card-details">
     <div class="paper-abstract">
-      <p class="kicker">Abstract</p>
+      <p class="kicker">{paper.data.section === "collaborations" ? "Research summary" : "Abstract"}</p>
       <p>{paper.data.abstract}</p>
     </div>
+    {(paper.data.publicPage || paper.data.external || paper.data.pdf) && (
+      <div class="paper-public-links">
+        {paper.data.publicPage && <a class="quiet-link" href={`/research/${paper.id}/`}>Paper details ↗</a>}
+        {paper.data.external && <a class="quiet-link" href={paper.data.external} target="_blank" rel="noopener noreferrer">{paper.data.identifier ? `Handle: ${paper.data.identifier}` : "External record"} ↗</a>}
+        {paper.data.pdf && <a class="quiet-link" href={paper.data.pdf} target="_blank" rel="noopener noreferrer">Read discussion paper (PDF) ↗</a>}
+      </div>
+    )}
     <div class="paper-data">
       <div>
         <p class="kicker">JEL codes</p>

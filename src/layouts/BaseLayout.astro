@@ -21,7 +21,7 @@ const person = {
     addressLocality: SITE.city,
     addressCountry: SITE.country,
   },
-  sameAs: [SITE.github],
+  sameAs: [SITE.github, SITE.scholar].filter(Boolean),
   knowsAbout: ['Macroeconomics', 'Survey Analysis', 'Household Expectations'],
 };
 ---

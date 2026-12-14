@@ -6,6 +6,8 @@ export const SITE = {
   email: 'riccardo.rasoni@phd.unipd.it',
   personalEmail: 'riccardorasoni@gmail.com',
   github: 'https://github.com/riccardorasoni-debug',
+  // Set to the verified public Google Scholar profile URL after account setup.
+  scholar: '' as string,
   institution: 'University of Padua',
   department: 'Department of Economics and Management “Marco Fanno”',
   streetAddress: 'Via del Santo 33',

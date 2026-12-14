@@ -14,6 +14,7 @@ const year = new Date().getFullYear();
       <a href={`mailto:${SITE.email}`}>Institutional email</a>
       <a href={`mailto:${SITE.personalEmail}`}>Personal email</a>
       <a class="icon-label" href={SITE.github} target="_blank" rel="noopener noreferrer"><GithubIcon /> GitHub</a>
+      {SITE.scholar && <a href={SITE.scholar} target="_blank" rel="noopener noreferrer">Google Scholar</a>}
     </div>
     <span class="footer-year">© {year}</span>
   </div>

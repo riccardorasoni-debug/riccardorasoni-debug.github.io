@@ -411,6 +411,17 @@ button:focus-visible {
   list-style: none;
 }
 
+.paper-card-text .paper-card-summary {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.paper-public-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
 .paper-card-summary::-webkit-details-marker {
   display: none;
 }
