@@ -1,0 +1,126 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../lib/site';
+const joinMail = `mailto:${SITE.email}?subject=${encodeURIComponent('ROS Community — request to join')}&body=${encodeURIComponent('Hello Riccardo,\n\nI am interested in testing ROS Community. My research area or intended use is:\n\nI would particularly like to explore:\n\nBest,')}`;
+---
+<BaseLayout
+  title="ROS Community | Riccardo Rasoni"
+  description="ROS Community is an experimental, invitation-based project for transparent, reproducible, and human-controlled AI-assisted academic research."
+>
+  <section class="ros-hero site-shell">
+    <div class="ros-hero-copy">
+      <p class="kicker">Experimental community project</p>
+      <h1>Building better research environments for humans and AI.</h1>
+      <p class="ros-lead">ROS Community is a collaborative experiment in making AI-assisted academic research more transparent, reproducible, and scientifically responsible.</p>
+      <div class="ros-actions">
+        <a class="ros-button" href={joinMail}>Request access <span aria-hidden="true">↗</span></a>
+        <a class="quiet-link" href="#inside">See what is inside <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <div class="ros-hero-mark" aria-hidden="true">
+      <span class="ros-mark-node ros-mark-human">Human</span>
+      <span class="ros-mark-line"></span>
+      <span class="ros-mark-core">ROS</span>
+      <span class="ros-mark-line"></span>
+      <span class="ros-mark-node ros-mark-ai">AI</span>
+      <small>rules · context · evidence</small>
+    </div>
+  </section>
+
+  <section class="ros-question site-shell">
+    <p>AI can write code, explore repositories, and run analyses.</p>
+    <h2>How can researchers remain in control of that process?</h2>
+  </section>
+
+  <section class="ros-preview site-shell" id="inside" aria-labelledby="inside-title">
+    <div class="section-heading">
+      <div>
+        <p class="kicker">A glimpse inside</p>
+        <h2 id="inside-title">Three ideas, one research environment.</h2>
+      </div>
+      <p class="ros-section-note">A preview, not the whole system.</p>
+    </div>
+
+    <div class="ros-preview-grid">
+      <article class="ros-preview-card ros-memory-card">
+        <div class="ros-mini-memory" aria-hidden="true">
+          <span>Context</span><b>→</b><span>Analysis</span><b>→</b><span>Updated context</span>
+        </div>
+        <p class="kicker">A project that remembers</p>
+        <h3>Persistent context</h3>
+        <p>New AI sessions and coauthors can start from the research question, previous decisions, evidence, failures, and open issues—rather than reconstructing the project from scratch.</p>
+      </article>
+
+      <article class="ros-preview-card ros-veracity-card">
+        <div class="ros-tsa" aria-label="Technical, statistical, and application checks">
+          <div><strong>T</strong><span>Technical</span><small>Is the code right?</small></div>
+          <div><strong>S</strong><span>Statistical</span><small>Where does it work?</small></div>
+          <div><strong>A</strong><span>Application</span><small>Is it right here?</small></div>
+        </div>
+        <p class="kicker">A project that checks</p>
+        <h3>Veracity, not confidence</h3>
+        <p>Correct code, statistical validity, and suitability for a particular research question are separate claims. Checks leave evidence; successful execution alone is never validation.</p>
+      </article>
+
+      <article class="ros-preview-card ros-dialogue-card">
+        <div class="ros-mini-dialogue" aria-hidden="true">
+          <span>AI 1<br /><small>independent view</small></span>
+          <span>AI 2<br /><small>independent view</small></span>
+          <b>freeze → reveal → critique</b>
+        </div>
+        <p class="kicker">A project that collaborates</p>
+        <h3>Disagreement stays visible</h3>
+        <p>Researchers, coauthors, and different AI agents can propose and challenge methods without treating agreement as truth or silently overwriting competing interpretations.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ros-boundary site-shell">
+    <div>
+      <p class="kicker">What ROS is</p>
+      <h2>A shared operating layer for your own research project.</h2>
+    </div>
+    <div class="ros-boundary-flow">
+      <span>ROS Community<br /><small>toolkit</small></span>
+      <b aria-hidden="true">→</b>
+      <span>Your private repository<br /><small>research stays yours</small></span>
+    </div>
+    <p>ROS supplies project instructions, context structures, and verification workflows. Your data, unpublished results, and project repository remain separate. Restricted data should never be exposed to AI tools or uploaded to GitHub.</p>
+  </section>
+
+  <section class="ros-principles site-shell">
+    <div class="section-heading">
+      <div>
+        <p class="kicker">Working principles</p>
+        <h2>Conscious use of AI in research.</h2>
+      </div>
+    </div>
+    <ol class="ros-principle-list">
+      <li><span>01</span><div><h3>Human responsibility</h3><p>Researchers remain responsible for questions, methods, interpretation, and claims.</p></div></li>
+      <li><span>02</span><div><h3>Evidence before confidence</h3><p>Trust comes from inspectable checks and recorded evidence—not from an AI saying that everything is correct.</p></div></li>
+      <li><span>03</span><div><h3>Privacy by design</h3><p>Research data and AI access are governed deliberately; restricted material remains outside accessible workspaces.</p></div></li>
+      <li><span>04</span><div><h3>Failures remain visible</h3><p>Rejected methods, warnings, and unresolved disagreements are part of the scientific record.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="ros-status site-shell">
+    <div>
+      <p class="kicker">Current status</p>
+      <h2>A small, invitation-based pilot.</h2>
+    </div>
+    <div>
+      <p>ROS Community is evolving through practical use. It is not a finished product, a privacy guarantee, or an automatic certificate of scientific validity.</p>
+      <p>The pilot is for researchers who want to test the workflow on their own projects, report limitations, and help improve the shared infrastructure without sharing private research content.</p>
+    </div>
+  </section>
+
+  <section class="ros-join site-shell">
+    <p class="kicker">Join the pilot</p>
+    <h2>Try it. Break it. Improve it with us.</h2>
+    <p>Tell me what kind of project you would like to initialise, what tools you use, and what you want to test. Access is currently coordinated by email.</p>
+    <div class="ros-actions">
+      <a class="ros-button ros-button-light" href={joinMail}>Request access <span aria-hidden="true">↗</span></a>
+      <a class="ros-text-link" href="/contact/">Ask a question <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</BaseLayout>

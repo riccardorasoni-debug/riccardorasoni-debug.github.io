@@ -346,6 +346,27 @@ button:focus-visible {
   transform: translate(3px, -3px);
 }
 
+.home-links .ros-home-link {
+  grid-column: 1 / -1;
+  padding-right: 0;
+  border-right: 0;
+}
+
+.home-links .ros-home-link > span::after {
+  content: "pilot";
+  display: inline-block;
+  margin-left: 0.65rem;
+  padding: 0.12rem 0.38rem;
+  border: 1px solid var(--border-strong);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
 .icon-label {
   display: inline-flex;
   align-items: center;
@@ -1109,6 +1130,419 @@ button:focus-visible {
   margin: 0;
 }
 
+.ros-research-callout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(42px, 7vw, 90px);
+  padding-top: 3.2rem;
+  padding-bottom: 6rem;
+  border-top: 1px solid var(--border-strong);
+}
+
+.ros-research-callout h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 3vw, 2.45rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.ros-research-callout > div:last-child {
+  align-self: end;
+}
+
+.ros-research-callout > div:last-child p {
+  max-width: 630px;
+  margin-bottom: 1.2rem;
+}
+
+/* ROS Community */
+.ros-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(320px, .82fr);
+  gap: clamp(54px, 8vw, 110px);
+  align-items: center;
+  min-height: min(760px, calc(100vh - 82px));
+  padding-top: clamp(76px, 10vw, 126px);
+  padding-bottom: clamp(82px, 11vw, 136px);
+}
+
+.ros-hero h1 {
+  max-width: 850px;
+  margin: 0 0 1.6rem;
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 6vw, 5.4rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: .98;
+}
+
+.ros-lead {
+  max-width: 720px;
+  margin-bottom: 2rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  line-height: 1.55;
+}
+
+.ros-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.7rem;
+  align-items: center;
+}
+
+.ros-button {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.6rem;
+  min-width: 190px;
+  padding: .8rem 1rem;
+  background: var(--accent);
+  color: var(--surface);
+  font-weight: 700;
+}
+
+.ros-button:hover {
+  transform: translateY(-2px);
+}
+
+.ros-hero-mark {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 54px 1.2fr 54px 1fr;
+  align-items: center;
+  min-height: 290px;
+  padding: 2rem 1.4rem 3.5rem;
+  border: 1px solid var(--border-strong);
+  background: color-mix(in srgb, var(--surface) 74%, transparent);
+}
+
+.ros-mark-node,
+.ros-mark-core {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  font-family: var(--font-serif);
+  font-size: clamp(.85rem, 1.4vw, 1.05rem);
+}
+
+.ros-mark-core {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--surface);
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
+}
+
+.ros-mark-line {
+  height: 1px;
+  background: var(--accent);
+}
+
+.ros-hero-mark small {
+  position: absolute;
+  right: 0;
+  bottom: 1.15rem;
+  left: 0;
+  color: var(--muted);
+  font-size: .73rem;
+  letter-spacing: .09em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.ros-question {
+  display: grid;
+  grid-template-columns: minmax(220px, .65fr) minmax(0, 1.35fr);
+  gap: clamp(42px, 8vw, 110px);
+  padding-top: clamp(78px, 10vw, 124px);
+  padding-bottom: clamp(80px, 11vw, 132px);
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border);
+}
+
+.ros-question > p {
+  margin: .35rem 0 0;
+}
+
+.ros-question h2,
+.ros-boundary h2,
+.ros-principles .section-heading h2,
+.ros-status h2,
+.ros-join h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3.35rem);
+  font-weight: 500;
+  letter-spacing: -.04em;
+  line-height: 1.08;
+}
+
+.ros-preview,
+.ros-principles {
+  padding-top: clamp(82px, 11vw, 132px);
+  padding-bottom: clamp(88px, 12vw, 142px);
+}
+
+.ros-section-note {
+  max-width: 280px;
+  margin: 0;
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.ros-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--border-strong);
+  background: var(--border-strong);
+}
+
+.ros-preview-card {
+  min-height: 570px;
+  padding: clamp(28px, 3.4vw, 46px);
+  background: var(--surface);
+}
+
+.ros-preview-card > h3 {
+  margin: 0 0 1rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+
+.ros-mini-memory,
+.ros-tsa,
+.ros-mini-dialogue {
+  height: 225px;
+  margin-bottom: 2.2rem;
+}
+
+.ros-mini-memory {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+}
+
+.ros-mini-memory span {
+  padding: .62rem .7rem;
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+  font-size: .72rem;
+  text-align: center;
+}
+
+.ros-mini-memory span:last-child {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--surface);
+}
+
+.ros-mini-memory b {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.ros-tsa {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .55rem;
+  align-items: stretch;
+}
+
+.ros-tsa > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: .8rem .55rem;
+  border: 1px solid var(--border-strong);
+  text-align: center;
+}
+
+.ros-tsa > div:nth-child(2) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.ros-tsa strong {
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.ros-tsa span {
+  margin: .45rem 0 .25rem;
+  color: var(--ink);
+  font-size: .68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.ros-tsa small {
+  color: var(--muted);
+  font-size: .67rem;
+  line-height: 1.35;
+}
+
+.ros-mini-dialogue {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  align-content: center;
+}
+
+.ros-mini-dialogue span {
+  padding: 1rem .75rem;
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  text-align: center;
+}
+
+.ros-mini-dialogue small {
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: .65rem;
+}
+
+.ros-mini-dialogue b {
+  grid-column: 1 / -1;
+  padding-top: .8rem;
+  border-top: 1px solid var(--accent);
+  color: var(--accent);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-align: center;
+}
+
+.ros-boundary {
+  display: grid;
+  grid-template-columns: minmax(260px, .9fr) minmax(0, 1.1fr);
+  gap: 2.8rem clamp(50px, 8vw, 110px);
+  padding-top: clamp(75px, 10vw, 120px);
+  padding-bottom: clamp(78px, 10vw, 124px);
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border);
+}
+
+.ros-boundary-flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.ros-boundary-flow span {
+  padding: 1rem;
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  text-align: center;
+}
+
+.ros-boundary-flow span:last-child {
+  border-color: var(--accent);
+}
+
+.ros-boundary-flow small {
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: .7rem;
+}
+
+.ros-boundary > p {
+  grid-column: 2;
+  margin: 0;
+}
+
+.ros-principle-list {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border-strong);
+  list-style: none;
+}
+
+.ros-principle-list li {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 2rem;
+  padding: 1.55rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.ros-principle-list li > span {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.ros-principle-list h3 {
+  margin: 0 0 .25rem;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+
+.ros-principle-list p {
+  max-width: 720px;
+  margin: 0;
+}
+
+.ros-status {
+  display: grid;
+  grid-template-columns: minmax(250px, .8fr) minmax(0, 1.2fr);
+  gap: clamp(50px, 8vw, 110px);
+  padding: clamp(74px, 9vw, 108px) 0;
+  border-top: 1px solid var(--border-strong);
+}
+
+.ros-status > div:last-child p:last-child {
+  margin-bottom: 0;
+}
+
+.ros-join {
+  margin-bottom: clamp(74px, 10vw, 118px);
+  padding: clamp(52px, 7vw, 78px);
+  background: var(--accent);
+  color: var(--surface);
+}
+
+.ros-join .kicker,
+.ros-join p,
+.ros-join .ros-text-link {
+  color: color-mix(in srgb, var(--surface) 82%, transparent);
+}
+
+.ros-join h2 {
+  max-width: 780px;
+  color: var(--surface);
+}
+
+.ros-join > p:not(.kicker) {
+  max-width: 680px;
+  margin: 1.25rem 0 2rem;
+}
+
+.ros-button-light {
+  border: 1px solid var(--surface);
+  background: var(--surface);
+  color: var(--accent);
+}
+
+.ros-text-link {
+  font-weight: 700;
+}
+
 .about-grid {
   display: grid;
   grid-template-columns: minmax(320px, 1fr) minmax(0, 1fr);
@@ -1610,8 +2044,33 @@ button:focus-visible {
   .home-about,
   .home-about > div,
   .about-grid,
-  .small-callout {
+  .small-callout,
+  .ros-research-callout,
+  .ros-hero,
+  .ros-question,
+  .ros-boundary,
+  .ros-status {
     grid-template-columns: 1fr;
+  }
+
+  .ros-hero {
+    min-height: auto;
+  }
+
+  .ros-hero-mark {
+    width: min(100%, 520px);
+  }
+
+  .ros-preview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ros-preview-card {
+    min-height: 0;
+  }
+
+  .ros-boundary > p {
+    grid-column: auto;
   }
 
   .home-about {
@@ -1758,6 +2217,59 @@ button:focus-visible {
     min-height: 76px;
     padding: 0.7rem 0;
     border-right: 0;
+  }
+
+  .home-links .ros-home-link {
+    grid-column: auto;
+  }
+
+  .ros-hero h1 {
+    font-size: clamp(2.75rem, 13vw, 4rem);
+  }
+
+  .ros-hero-mark {
+    grid-template-columns: 1fr 30px 1.15fr 30px 1fr;
+    min-height: 235px;
+    padding-inline: .8rem;
+  }
+
+  .ros-question {
+    gap: 1.5rem;
+  }
+
+  .ros-preview .section-heading {
+    display: block;
+  }
+
+  .ros-section-note {
+    margin-top: .7rem;
+  }
+
+  .ros-mini-memory {
+    gap: .3rem;
+  }
+
+  .ros-mini-memory span {
+    padding: .5rem .35rem;
+  }
+
+  .ros-boundary-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .ros-boundary-flow b {
+    transform: rotate(90deg);
+    text-align: center;
+  }
+
+  .ros-principle-list li {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .ros-join {
+    width: 100%;
+    padding-inline: 17px;
   }
 
   .chess-dialog,
@@ -1929,3 +2441,4 @@ button:focus-visible {
     transition: none !important;
   }
 }
+
